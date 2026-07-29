@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/asaghafi68/platformctl/pkg/kubernetes"
+	"github.com/asaghafi68/platformctl/internal/kubernetes"
 )
 
 func main() {
