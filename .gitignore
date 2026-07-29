@@ -1,14 +1,13 @@
-# Binaries
+# Build artifacts
 platformctl
 
-# Go workspace
-bin/
+# Go
+*.exe
+*.test
+*.out
 
 # IDE
 .vscode/
 
-# OS
+# macOS
 .DS_Store
-
-# Logs
-*.log
